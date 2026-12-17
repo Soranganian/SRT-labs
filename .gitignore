@@ -1,0 +1,46 @@
+# Visual Studio, VS Code, CLion
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+
+# CMake
+build/
+build-*/
+cmake-build-*/
+out/
+CMakeFiles/
+CMakeCache.txt
+CMakeUserPresets.json
+cmake_install.cmake
+CTestTestfile.cmake
+compile_commands.json
+.ninja_*
+build.ninja
+*.sln
+*.slnx
+*.vcxproj*
+
+# Build output
+Debug/
+Release/
+RelWithDebInfo/
+MinSizeRel/
+x64/
+x86/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.lib
+*.exp
+*.tlog
+*.log
+
+# Temporary files
+~$*
+Thumbs.db
+Desktop.ini
